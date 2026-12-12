@@ -9,15 +9,15 @@
 ---
 
 ## ✨ Features
-- **Turbo T4 GPU Inference** — KV-prefix attention optimization + T4 FP16 Tensor Core acceleration + cached reference encoding (`build_prompt_cache` reuse)
+- **🔒 Locked Voice Core (`v1.0-locked-core`)** — Verified studio voice cloning & human realism DSP locked in place across updates
+- **⚡ Turbo T4 GPU Inference & Voice Caching** — KV-prefix attention optimization + T4 FP16 Tensor Cores + in-memory prompt cache reuse (`Speed Profiles` for 12-step locked studio quality or 6–8 step fast generation)
+- **🏷️ Custom Named Outputs (WAV + MP3 + SRT)** — Automatically names generated files from your Creator Name and pasted script `# Title Heading`, exporting 48kHz WAV, fast 192kbps MP3, and synced `.srt` subtitles
+- **🤖 Smart Script & AI Intro Cleaner** — Filters ChatGPT/AI intro/outro chatter, Markdown formatting, and `[00:00]` timestamps while keeping 10–15+ min scripts smooth and OOM-safe
+- **💾 Reusable Voice Presets & Google Drive Sync** — Save encoded voice profiles on Google Drive so you can clone without re-uploading audio, plus auto-save named outputs to Drive
+- **🎵 Optional BGM Auto-Ducking & Single-Line Fixer** — Mix background music that automatically ducks under voice, or regenerate a single line/chunk in seconds without re-running the full script
 - **Fast Model Downloads** — High-performance Xet downloads to fast local Colab SSD with automatic checksum/header verification
-- **Text-to-Speech** — Natural prosody across 30+ languages and 48kHz audio output
-- **Voice Design** — Create custom voices from natural-language descriptions (no reference audio required)
-- **Voice Cloning** — Clone timbre, accent, and speaking style from a 5–30s reference clip
-- **Ultimate Cloning** — Maximum-fidelity cloning using reference audio + exact transcript
-- **Long-Script Support (10–15+ min Audio)** — Automatically splits long scripts into sentence chunks, locks voice consistency across chunks, and streams stitched audio to disk without T4 GPU OOM
-- **Gradio Web UI** — Standalone mobile-friendly link + seed locking and live chunk progress
-- **Google Drive Persistent Cache** — Optional built-in Colab toggle that stores verified model weights on Google Drive safely
+- **Text-to-Speech & Voice Design** — Natural prosody across 30+ languages and 48kHz audio output
+- **Voice Cloning & Ultimate Cloning** — High-fidelity voice cloning from 5–30s audio (plus transcript-guided continuation mode)
 
 ---
 
@@ -36,9 +36,9 @@ Click the badge below to launch **CineVoice AI** directly in Google Colab:
 
 ---
 
-## 💾 Optional: One-Click Google Drive Persistent Cache
+## 💾 Optional: One-Click Google Drive Cache, Voice Presets & Auto-Save
 
-The Colab notebook includes a built-in toggleable **Google Drive Persistent Cache** cell that downloads weights to fast local SSD at full speed, validates checkpoints, and syncs clean files to `/content/drive/MyDrive/CineVoice_AI_cache/model_files` so future launches are much faster without Drive FUSE corruption.
+The Colab notebook includes a built-in toggleable **Google Drive Persistent Cache** cell that downloads weights to fast local SSD at full speed, validates checkpoints, and syncs clean files to `/content/drive/MyDrive/CineVoice_AI_cache/model_files`, saved voice presets (`voice_presets`), and named `.wav` / `.mp3` / `.srt` outputs (`/content/drive/MyDrive/CineVoice_AI_outputs`) without Drive FUSE corruption.
 
 ---
 
