@@ -23,9 +23,11 @@
 
 ## 🚀 Open in Google Colab
 
-Click the badge below to launch **CineVoice AI** directly in Google Colab:
+Click the button or link below to launch **CineVoice AI** directly in Google Colab:
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shriramnag/CineVoice-AI/blob/main/CineVoice_AI_Colab.ipynb)
+
+👉 **[Launch CineVoice AI in Google Colab](https://colab.research.google.com/github/shriramnag/CineVoice-AI/blob/main/CineVoice_AI_Colab.ipynb)**
 
 ### Quick Start
 1. Open the notebook using **Open in Colab** above.
